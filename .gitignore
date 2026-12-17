@@ -5,4 +5,4 @@ anchor_project/target/
 anchor_project/.anchor/
 .uso/
 packages/uso-core/dist/
-config.bat
+.env
